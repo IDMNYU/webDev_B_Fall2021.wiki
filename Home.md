@@ -8,3 +8,5 @@ Student class sites:
 * rodrigo ⚀
 * Khin 🎶 
 * Evan 🐲
+* Zixuan 😈
+* Zixuan - [GitHub](https://github.com/PIG208)
