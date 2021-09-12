@@ -7,3 +7,4 @@ Student class sites:
 * kyle - [practice](http://www.reddit.com)
 * rodrigo ⚀
 * Khin 🎶 
+* Evan 🐲
