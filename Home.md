@@ -4,4 +4,4 @@ Student class sites:
 * Rebecca 🤳
 * rebecca - [my reading response](http://www.google.com)
 * kyle ☥
-* kyle - [just for practice](http://www.reddit.com)
+* kyle - [practice](http://www.reddit.com)
