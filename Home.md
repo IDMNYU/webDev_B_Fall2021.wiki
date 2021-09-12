@@ -6,3 +6,4 @@ Student class sites:
 * kyle ☥
 * kyle - [practice](http://www.reddit.com)
 * rodrigo ⚀
+* Khin 🎶 
