@@ -10,3 +10,4 @@ Student class sites:
 * Evan 🐲
 * Zixuan 😈
 * Zixuan - [GitHub](https://github.com/PIG208)
+* Nidhi 🕺
