@@ -5,3 +5,4 @@ Student class sites:
 * rebecca - [my reading response](http://www.google.com)
 * kyle ☥
 * kyle - [practice](http://www.reddit.com)
+* rodrigo ⚀
