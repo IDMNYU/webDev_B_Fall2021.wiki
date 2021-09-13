@@ -1,15 +1,24 @@
 ##### Class 02 - Monday September 13
-More to come. ignore for now as these are professor leopold's notes for later. 9/7 8:07 pm
-##### Class 03 - Wednesday September 15
-### Assignment
-* Write a response to the “text.” Do not simply summarize what you saw, instead tell us your thoughts. Did a moment jump out at or resonate with you? Did you disagree with something? Did it make you think of something you hadn’t thought previously? Be prepared to talk about your ideas with your class mates next week. 
-* Using the sample HTML - create a webpage to contain your written response.
-###### Ways of Seeing Further Reading
-* [Ways of Seeing - John Berger, 1972](http://waysofseeingwaysofseeing.com/ways-of-seeing-john-berger-5.7.pdf)
-* [The Work of Art in the Age of Mechanical Reproduction - Walter Benjamin, 1935](https://web.mit.edu/allanmc/www/benjamin.pdf)
+* Review Github authorship
+* Why Unix Bash?
+  * Unix Exercise - Cleaning the Fridge
+* Intro to HTML
 
-Assignment:
-Reading - Vannevar Bush, 1945 + Tim Berners Lee, 2010
-Write 1-3 paragraphs reflecting on the readings. Do not simply summarize what you saw, instead tell us your thoughts. Did a moment jump out at or resonate with you? Did you disagree with something? Did it make you think of something you hadn’t thought previously?
-* Using the sample HTML, create a webpage to contain your written response. Include at least one image to illustrate your thoughts. 
-* Push your new class site to Github pages
+### Assignment for Wednesday
+* Finish cleaning the fridge exercise
+
+##### Class 03 - Wednesday September 15
+* Review Unix Commands
+* Intro to HTML
+
+### Assignment for Monday
+* Readings:  
+  * [As We May Think](https://www.theatlantic.com/magazine/archive/1945/07/as-we-may-think/303881/) - Vannevar Bush, 1945
+  * [Long Live the Web](http://oldobjectsnewideas.com/_reading/Berners-Lee_LongLiveWeb2010.pdf) - Tim Berners Lee, 2010 
+* Write 1-3 paragraphs reflecting on the readings + use as content for your first HTML homework page. 
+* Using the sample HTML - create a webpage to contain your written response. Your page must contain the following HTML Elements.
+
+
+
+
+
