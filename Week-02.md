@@ -1,6 +1,6 @@
 ##### Class 02 - Monday September 13
 * Review Github
-* Why Unix Bash?
+* Why Unix Bash? - control!, git, local http server
   * Unix Exercise - Cleaning the Fridge
 * Intro to HTML
 
