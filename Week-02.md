@@ -1,5 +1,6 @@
 ##### Class 02 - Monday September 13
 * Review Github
+* Finish what is the web 
 * Why Unix Bash? - control!, git, local http server (plus: THE FUTURE)
   * Unix Exercise - Cleaning the Fridge
 * Intro to HTML
