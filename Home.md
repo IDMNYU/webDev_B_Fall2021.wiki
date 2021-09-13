@@ -12,3 +12,4 @@ Student class sites:
 * Zixuan - [GitHub](https://github.com/PIG208)
 * Nidhi 🕺
 * Michelle 🌚
+* Frank 👽 
