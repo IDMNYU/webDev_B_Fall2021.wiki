@@ -13,4 +13,4 @@ Student class sites:
 * Nidhi 🕺
 * Michelle 🌚
 * Frank 👽 
-* monserat ⁂ 
+* Monserat ⁂ 
