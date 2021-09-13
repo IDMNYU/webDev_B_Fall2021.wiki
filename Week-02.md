@@ -5,7 +5,7 @@
 * Intro to HTML
 
 ###### Assignment for Wednesday
-* Finish cleaning the fridge exercise
+Finish cleaning the fridge exercise
 
 ##### Class 03 - Wednesday September 15
 * Review Unix Commands
