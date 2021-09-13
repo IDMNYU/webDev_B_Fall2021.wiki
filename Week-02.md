@@ -1,5 +1,5 @@
 ##### Class 02 - Monday September 13
-* Review Github authorship
+* Review Github
 * Why Unix Bash?
   * Unix Exercise - Cleaning the Fridge
 * Intro to HTML
