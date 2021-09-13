@@ -3,9 +3,7 @@
 * Finish what is the web 
 * Why Unix Bash? - control!, git, local http server (plus: THE FUTURE)
   * Unix Exercise - Cleaning the Fridge
-* Intro to HTML
 
-* weird tilde thing https://discussions.apple.com/thread/1122288
 
 ###### Assignment for Wednesday
 Finish cleaning the fridge exercise
