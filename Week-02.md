@@ -20,7 +20,8 @@ Finish cleaning the fridge exercise
 * Write 1-3 paragraphs reflecting on the readings + use as content for your first HTML homework page. 
 * Using the sample HTML - create a webpage to contain your written response. Your page must contain the following HTML Elements.
 
-
+##### Student work:
+* Sally - [my homework](https://twitter.com/rebeccaleopold/status/1356714906289111046/photo/1)
 
 
 
