@@ -2,7 +2,6 @@ Welcome to the webDev_B_Fall2021 wiki!
 Student class sites:
 
 * Rebecca 🤳
-* rebecca - [my reading response](http://www.google.com)
 * kyle ☥
 * kyle - [practice](http://www.reddit.com)
 * rodrigo ⚀
