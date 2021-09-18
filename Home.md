@@ -14,3 +14,4 @@ Student class sites:
 * Frank 👽 
 * Monserat ⁂ 
 * Lillian 🤡
+* Stephanie :monkey:
