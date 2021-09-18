@@ -28,6 +28,6 @@ Finish cleaning the fridge exercise
 
 ##### Student work:
 * rebecca- [my homework](https://twitter.com/rebeccaleopold/status/1356714906289111046/photo/1)
-
+* Zixuan - [my homework](https://pig208.github.io/Webdev/articles/reflection.html)
 
 
