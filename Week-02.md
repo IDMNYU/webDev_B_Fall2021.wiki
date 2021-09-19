@@ -30,5 +30,4 @@ Finish cleaning the fridge exercise
 * rebecca- [my homework](https://twitter.com/rebeccaleopold/status/1356714906289111046/photo/1)
 * Zixuan - [my homework](https://pig208.github.io/Webdev/articles/reflection.html)
 * Khin - [my homework](https://twitter.com/Khin_KSM/status/1439379484281556992)
-
-
+* Frank - [my homework](https://docs.google.com/document/d/1sxPqK6HBdIUMToUZnwIxYe4QgqrUs83Pidzqa_17hCI/edit?usp=sharing)
