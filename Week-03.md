@@ -1,6 +1,10 @@
-This is in under construction and will change before next week.  These are rebecca's notes. -- 10:00 pm Sunday 9/12
 ##### Class 04 - Monday September 20
+* Discuss readings + response site
+* Setting up Git
+* Setting up class site with Github Pages
+
 ##### Class 05 - Wednesday September 22
+
 
 ###### Ways of Seeing Further Reading
 * [Ways of Seeing - John Berger, 1972](http://waysofseeingwaysofseeing.com/ways-of-seeing-john-berger-5.7.pdf)
