@@ -13,6 +13,6 @@ Student class sites:
 * Michelle 🌚
 * Frank 👽 
 * Monserat ⁂ 
-* Lillian 🤡
+* Lillian 🤡 [github](https://github.com/moyanlee/Webdev)
 * Stephanie :monkey:
 * Stephanie Tam 🍓 
