@@ -31,7 +31,7 @@ Finish cleaning the fridge exercise
 * Zixuan - [my homework](https://pig208.github.io/Webdev/articles/reflection.html)
 * Khin - [my homework](https://twitter.com/Khin_KSM/status/1439379484281556992)
 * Frank - [my homework](https://docs.google.com/document/d/1sxPqK6HBdIUMToUZnwIxYe4QgqrUs83Pidzqa_17hCI/edit?usp=sharing)
-* Kyle - [my homework](https://docs.google.com/document/d/1lzOxdog0iTpZfqKsoMqPwVWG9oDog1ALPskY8wA0Wyo/edit?usp=sharing)
+* Kyle X - [my homework](https://docs.google.com/document/d/1lzOxdog0iTpZfqKsoMqPwVWG9oDog1ALPskY8wA0Wyo/edit?usp=sharing)
 * Rodrigo - [my homework](https://docs.google.com/document/d/1W_p2CE81nJIjNnuQ4sxSryXshblvjCwmibPIa3mQt-g/edit?usp=sharing)
 * Monserat - [my homework](https://docs.google.com/document/d/1M0YA81chOwZwsMWvuRONRqKq_FvMs3xWA1k2W2hUz7U/edit?usp=sharing)
 * Nidhi - [my homework](https://docs.google.com/document/d/1QWvRDTs8e4ykqz5ZuB1M8H3PHid8izNMbjq26p0cG7Q/edit?usp=sharing)
