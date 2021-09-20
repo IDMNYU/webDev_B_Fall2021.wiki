@@ -35,3 +35,4 @@ Finish cleaning the fridge exercise
 * Rodrigo - [my homework](https://docs.google.com/document/d/1W_p2CE81nJIjNnuQ4sxSryXshblvjCwmibPIa3mQt-g/edit?usp=sharing)
 * Monserat - [my homework](https://docs.google.com/document/d/1M0YA81chOwZwsMWvuRONRqKq_FvMs3xWA1k2W2hUz7U/edit?usp=sharing)
 * Nidhi - [my homework](https://docs.google.com/document/d/1QWvRDTs8e4ykqz5ZuB1M8H3PHid8izNMbjq26p0cG7Q/edit?usp=sharing)
+* Michelle -[my homework](https://docs.google.com/document/d/11kllgjIvICuukOkMN_h6poOvI8nP5ziMdjgupcEpjYA/edit?usp=sharing)
