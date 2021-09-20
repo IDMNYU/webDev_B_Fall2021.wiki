@@ -32,3 +32,4 @@ Finish cleaning the fridge exercise
 * Khin - [my homework](https://twitter.com/Khin_KSM/status/1439379484281556992)
 * Frank - [my homework](https://docs.google.com/document/d/1sxPqK6HBdIUMToUZnwIxYe4QgqrUs83Pidzqa_17hCI/edit?usp=sharing)
 * Kyle - [my homework](https://docs.google.com/document/d/1lzOxdog0iTpZfqKsoMqPwVWG9oDog1ALPskY8wA0Wyo/edit?usp=sharing)
+* Rodrigo - [my homework(https://docs.google.com/document/d/1W_p2CE81nJIjNnuQ4sxSryXshblvjCwmibPIa3mQt-g/edit?usp=sharing)
