@@ -15,3 +15,4 @@ Student class sites:
 * Monserat ⁂ 
 * Lillian 🤡
 * Stephanie :monkey:
+* Stephanie Tam 🍓 
