@@ -11,7 +11,7 @@ Student class sites:
 * Zixuan - [GitHub](https://github.com/PIG208)
 * Nidhi 🕺
 * Michelle 🌚
-* Frank 👽 
+* Frank 👽 - [Class Site](https://furrank.github.io/)
 * Monserat ⁂ 
 * Lillian 🤡 [github](https://github.com/moyanlee/Webdev)
 * Stephanie :monkey:
