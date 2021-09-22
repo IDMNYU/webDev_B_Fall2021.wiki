@@ -4,7 +4,7 @@ Student class sites:
 * Rebecca 🤳 - [myGreatClassSite](https://rebleo.github.io/)
 * kyle x ☥ - [site](https://ktx203.github.io)
 * rodrigo ⚀
-* Khin 🎶 
+* Khin 🎶 - [Class Site](https://khinkhin7.github.io/)
 * Evan 🐲
 * Zixuan 😈 - [Class Site](https://pig208.github.io/Webdev)
 * Nidhi 🕺
