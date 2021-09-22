@@ -19,7 +19,7 @@
 * Class Site Studio!!
 
 ###### Homework for Monday:
-Craft a response to the Berger “text.” This shouldn’t be a “written” response. With the bit of HTML you now know - using image, text (or sound or video) and hyperlinks to create a “poster” for your interpretation of Ways of Seeing. If you’ve done any web programming before including CSS - show us what you know. And most importantly: be creative! Post a link to by your name [below]
+Craft a response to the Berger “text.” This shouldn’t be a “written” response. With the bit of HTML you now know - using image, text (or sound or video) and hyperlinks to create a “poster” for your interpretation of Ways of Seeing. If you’ve done any web programming before including CSS - show us what you know. And most importantly: be creative! Post a link to by your name [below](https://github.com/IDMNYU/webDev_B_Fall2021/wiki/Week-03#ways-of-seeing-response-sites)
 
 ###### Ways of Seeing Optional Further Reading
 * [Ways of Seeing - John Berger, 1972](http://waysofseeingwaysofseeing.com/ways-of-seeing-john-berger-5.7.pdf) - book version of BBC show
