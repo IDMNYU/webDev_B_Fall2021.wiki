@@ -38,3 +38,4 @@ Finish cleaning the fridge exercise
 * Michelle -[my homework](https://docs.google.com/document/d/11kllgjIvICuukOkMN_h6poOvI8nP5ziMdjgupcEpjYA/edit?usp=sharing)
 * Lillian - [my homework](https://docs.google.com/document/d/1Rc-MEhUfC2F4IVTv4nnmc4LC35a88XeLeUGaRzF5qT0/edit?usp=sharing)
 * Stephanie T. - [my homework](https://st3593.github.io/week02/)
+* Stephanie R. - [my homework](https://docs.google.com/document/d/1xhHLOnDbwtITLV3Vj0ASApTgUMbj9qBR-D_dPdXNubk/edit?usp=sharing)
