@@ -11,7 +11,7 @@ Student class sites:
 * Michelle 🌚 - [Class Site](https://wan-michelle.github.io)
 * Frank 👽 - [Class Site](https://furrank.github.io/)
 * Monserat ⁂ 
-* Lillian 🤡 [Class Site](https://github.com/moyanlee/Webdev)
+* Lillian 🤡 [Class Site](https://moyanlee.github.io)
 * Stephanie :monkey:
 * Stephanie T. 🍓 - [Class Site](https://st3593.github.io/)
 * Lila 🌷
