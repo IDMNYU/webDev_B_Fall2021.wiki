@@ -27,4 +27,3 @@ Craft a response to the Berger “text.” This shouldn’t be a “written” r
 #### Ways of Seeing Response Sites:
 * stdnt 1
 * stdnt 2
-* kyle x [poster on site](ktx203.github.io) + [image of poster](https://docs.google.com/document/d/1Ert_XnaD9qPnfCidX0-VnLFOS_VncWDqdGtcQTM3pEw/edit?usp=sharing)
