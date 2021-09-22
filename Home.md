@@ -3,6 +3,7 @@ Student class sites:
 
 * Rebecca 🤳 - [myGreatClassSite](https://rebleo.github.io/)
 * kyle x ☥ - [site](https://ktx203.github.io)
+* Kyle P. 🌞 - [site](https://kylepayen02.github.io/)
 * rodrigo ⚀
 * Khin 🎶 - [Class Site](https://khinkhin7.github.io/)
 * Evan 🐲
