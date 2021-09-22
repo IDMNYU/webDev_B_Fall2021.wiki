@@ -15,4 +15,4 @@ Student class sites:
 * Monserat ⁂ 
 * Lillian 🤡 [github](https://github.com/moyanlee/Webdev)
 * Stephanie :monkey:
-* Stephanie Tam 🍓 
+* Stephanie T. 🍓 - [Class Site](https://st3593.github.io/)
