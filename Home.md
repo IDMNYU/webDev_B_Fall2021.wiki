@@ -2,7 +2,7 @@ Welcome to the webDev_B_Fall2021 wiki!
 Student class sites:
 
 * Rebecca 🤳 - [myGreatClassSite](https://rebleo.github.io/)
-* kyle ☥ -[site](http://www.ktx203.github.io)
+* kyle ☥ - [site](http://www.ktx203.github.io)
 * rodrigo ⚀
 * Khin 🎶 
 * Evan 🐲
