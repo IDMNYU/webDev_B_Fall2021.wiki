@@ -6,8 +6,7 @@ Student class sites:
 * rodrigo ⚀
 * Khin 🎶 
 * Evan 🐲
-* Zixuan 😈
-* Zixuan - [GitHub](https://github.com/PIG208)
+* Zixuan 😈 - [Class Site](https://pig208.github.io/Webdev)
 * Nidhi 🕺
 * Michelle 🌚 - [Class Site](https://github.com/wan-michelle/michelle.github.io)
 * Frank 👽 - [Class Site](https://furrank.github.io/)
