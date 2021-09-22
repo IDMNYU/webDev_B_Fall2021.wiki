@@ -8,7 +8,7 @@ Student class sites:
 * Evan 🐲
 * Zixuan 😈 - [Class Site](https://pig208.github.io/Webdev)
 * Nidhi 🕺 - [Class Site](https://nk2788.github.io/)
-* Michelle 🌚 - [Class Site](https://michelle.github.io)
+* Michelle 🌚 - [Class Site](https://wan-michelle.github.io)
 * Frank 👽 - [Class Site](https://furrank.github.io/)
 * Monserat ⁂ 
 * Lillian 🤡 [Class Site](https://github.com/moyanlee/Webdev)
