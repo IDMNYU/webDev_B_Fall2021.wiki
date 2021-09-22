@@ -25,5 +25,5 @@ Craft a response to the Berger “text.” This shouldn’t be a “written” r
 * [The Work of Art in the Age of Mechanical Reproduction - Walter Benjamin, 1935](https://web.mit.edu/allanmc/www/benjamin.pdf)
 
 #### Ways of Seeing Response Sites:
-* kyle x [ways of seeing response](https://docs.google.com/document/d/1Ert_XnaD9qPnfCidX0-VnLFOS_VncWDqdGtcQTM3pEw/edit?usp=sharing)
+* stdnt 1
 * stdnt 2
