@@ -13,6 +13,6 @@ Student class sites:
 * Frank 👽 - [Class Site](https://furrank.github.io/)
 * Monserat ⁂ 
 * Lillian 🤡 [Class Site](https://moyanlee.github.io)
-* Stephanie :monkey:
+* Stephanie :monkey: [Class Site](https://rosales-stephanie.github.io)
 * Stephanie T. 🍓 - [Class Site](https://st3593.github.io/)
 * Lila 🌷
