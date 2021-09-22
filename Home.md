@@ -9,7 +9,7 @@ Student class sites:
 * Zixuan 😈
 * Zixuan - [GitHub](https://github.com/PIG208)
 * Nidhi 🕺
-* Michelle 🌚
+* Michelle 🌚 - [Class Site](https://github.com/wan-michelle/michelle.github.io)
 * Frank 👽 - [Class Site](https://furrank.github.io/)
 * Monserat ⁂ 
 * Lillian 🤡 [github](https://github.com/moyanlee/Webdev)
