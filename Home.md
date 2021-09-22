@@ -7,7 +7,7 @@ Student class sites:
 * Khin 🎶 - [Class Site](https://khinkhin7.github.io/)
 * Evan 🐲
 * Zixuan 😈 - [Class Site](https://pig208.github.io/Webdev)
-* Nidhi 🕺
+* Nidhi 🕺 - [Class Site](https://nk2788.github.io/)
 * Michelle 🌚 - [Class Site](https://github.com/wan-michelle/michelle.github.io)
 * Frank 👽 - [Class Site](https://furrank.github.io/)
 * Monserat ⁂ 
