@@ -26,4 +26,4 @@ Craft a response to the Berger “text.” This shouldn’t be a “written” r
 
 #### Ways of Seeing Response Sites:
 * kyle x [poster response](https://ktx203.github.io/poster)
-* stdnt 2
+* Frank [Poster](https://furrank.github.io/Assignment02/)
