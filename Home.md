@@ -5,7 +5,7 @@ Student class sites:
 * kyle x ☥ - [site](https://ktx203.github.io)
 * Kyle P. 🌞 - [site](https://kylepayen02.github.io/)
 * rodrigo ⚀
-* Khin 🎶 - [Class Site](https:/KhinKhin7.github.io/)
+* Khin 🎶 - [Class Site](https://khinkhin7.github.io/)
 * Evan 🐲
 * Zixuan 😈 - [Class Site](https://pig208.github.io/Webdev)
 * Nidhi 🕺 - [Class Site](https://nk2788.github.io/)
