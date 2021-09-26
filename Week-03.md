@@ -28,3 +28,4 @@ Craft a response to the Berger “text.” This shouldn’t be a “written” r
 * kyle x [poster response](https://ktx203.github.io/poster)
 * Frank - [Poster](https://furrank.github.io/Assignment02/)
 * Khin - [Poster HW](https://khinkhin7.github.io/week3.html)
+* Stephanie T. - [poster](https://st3593.github.io/week03/)
