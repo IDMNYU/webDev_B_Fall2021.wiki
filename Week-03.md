@@ -32,3 +32,4 @@ Craft a response to the Berger “text.” This shouldn’t be a “written” r
 * Rodrigo - [poster](https://rlaldanac.github.io/assignment_02.html)
 * Michelle - [poster](https://wan-michelle.github.io/waysOfSeeing.html)
 * Nidhi - [poster](https://nk2788.github.io/week03/)
+* Zixuan - [interactive poster](https://pig208.github.io/Webdev/articles/ways_of_seeing.html)
