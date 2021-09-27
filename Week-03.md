@@ -30,3 +30,4 @@ Craft a response to the Berger “text.” This shouldn’t be a “written” r
 * Khin - [Poster HW](https://khinkhin7.github.io/week3.html)
 * Stephanie T. - [poster](https://st3593.github.io/week03/)
 * Rodrigo - [poster](https://rlaldanac.github.io/assignment_02.html)
+* Michelle - [poster](https://wan-michelle.github.io/waysOfSeeing.html)
