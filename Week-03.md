@@ -34,3 +34,4 @@ Craft a response to the Berger “text.” This shouldn’t be a “written” r
 * Nidhi - [poster](https://nk2788.github.io/week03/)
 * Zixuan - [interactive poster](https://pig208.github.io/Webdev/articles/ways_of_seeing.html)
 * Lillian - [poster](https://github.com/moyanlee/moyanlee.github.io/blob/master/Assignment02.html)
+* Kyle P. - [poster](https://kylepayen02.github.io/poster.html)
