@@ -1,8 +1,8 @@
 ##### Class 06 - Monday September 27
 * Discuss Ways of Seeing + first published websites!
-* Review hyperlinking
 * HTML Box Model
 * Intro to CSS
+
 
 ###### Assignment for Wednesday
 * Read - (skim really) - [MDN intro to CSS](https://developer.mozilla.org/en-US/docs/Web/CSS)
@@ -15,5 +15,6 @@
 
 ##### Class 07 - Wednesday September 29
 * Discuss hw
-* More CSS
 * Intro to net.art
+* Review hyperlinking
+* More CSS
