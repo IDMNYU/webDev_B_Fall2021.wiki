@@ -11,7 +11,7 @@
   * [border](https://developer.mozilla.org/en-US/docs/Web/CSS/border)
   * [padding](https://developer.mozilla.org/en-US/docs/Web/CSS/padding)
   * [margin](https://developer.mozilla.org/en-US/docs/Web/CSS/margin)
-* Copy your revised code and push it to your class site with under "Assignment 03"
+* Copy your revised code and push it to your class site with under "Assignment 03" post a link here (TBD)
 
 ##### Class 07 - Wednesday September 29
 * Discuss hw
