@@ -19,6 +19,7 @@
   * Stephanie T. - [assignment](https://st3593.github.io/week04/)
   * Frank - [Assignment](https://furrank.github.io/Assignment03/)
   * Lillian -[Assignment](https://moyanlee.github.io/Assignment03.html)
+  * Zixuan - [Assignment](https://pig208.github.io/Webdev/articles/ways_of_seeing.html)
 
 
 ##### Class 07 - Wednesday September 29
