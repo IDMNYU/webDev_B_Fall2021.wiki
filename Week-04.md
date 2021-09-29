@@ -26,6 +26,6 @@
 ##### Class 07 - Wednesday September 29
 * Discuss hw
 * More CSS 
-##### Classmate portraits:
+##### HW Classmate portraits:
 * Rebecca's portrait of John Smith
 
