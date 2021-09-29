@@ -18,6 +18,7 @@
   * Rodrigo - [assignment](https://rlaldanac.github.io/assignment_03.html)
   * Stephanie T. - [assignment](https://st3593.github.io/week04/)
   * Frank - [Assignment](https://furrank.github.io/Assignment03/)
+  * Lillian -[Assignment](https://moyanlee.github.io/Assignment03.html)
 
 
 ##### Class 07 - Wednesday September 29
