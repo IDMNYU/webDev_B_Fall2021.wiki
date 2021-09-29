@@ -22,6 +22,5 @@
 
 ##### Class 07 - Wednesday September 29
 * Discuss hw
-* Intro to net.art
 * Review hyperlinking
 * More CSS
