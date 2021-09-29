@@ -13,7 +13,7 @@
   * [border](https://developer.mozilla.org/en-US/docs/Web/CSS/border)
   * [padding](https://developer.mozilla.org/en-US/docs/Web/CSS/padding)
   * [margin](https://developer.mozilla.org/en-US/docs/Web/CSS/margin)
-* Copy your revised code and push it to your class site with under "Assignment 03" post a link here (TBD)
+* Copy your revised code and push it to your class site with under "Assignment 03" post a link here 
   * Nidhi - [assignment](https://nk2788.github.io/week04/)
   * Rodrigo - [assignment](https://rlaldanac.github.io/assignment_03.html)
   * Stephanie T. - [assignment](https://st3593.github.io/week04/)
@@ -25,5 +25,7 @@
 
 ##### Class 07 - Wednesday September 29
 * Discuss hw
-* Review hyperlinking
-* More CSS
+* More CSS 
+##### Classmate portraits:
+* Rebecca's portrait of John Smith
+
