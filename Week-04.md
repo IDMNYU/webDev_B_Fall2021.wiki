@@ -16,6 +16,7 @@
 * Copy your revised code and push it to your class site with under "Assignment 03" post a link here (TBD)
   * Nidhi - [assignment](https://nk2788.github.io/week04/)
   * Rodrigo - [assignment](https://rlaldanac.github.io/assignment_03.html)
+  * Stephanie T. - [assignment](https://st3593.github.io/week04/)
 
 ##### Class 07 - Wednesday September 29
 * Discuss hw
