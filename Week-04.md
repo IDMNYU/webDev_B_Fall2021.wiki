@@ -28,4 +28,5 @@
 * More CSS 
 ##### HW Classmate portraits:
 * Rebecca's portrait of John Smith
+* Lillian's portrait of Lila
 
