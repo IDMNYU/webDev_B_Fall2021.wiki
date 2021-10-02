@@ -29,4 +29,5 @@
 ##### HW Classmate portraits:
 * Rebecca's portrait of John Smith
 * Lillian - [assignment](https://moyanlee.github.io/Assignment04.html)
+* Frank - [Portrait of Stephanie R.](https://furrank.github.io/Portrait/)
 
