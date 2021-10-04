@@ -22,6 +22,7 @@
   * Zixuan - [Assignment](https://pig208.github.io/Webdev/articles/ways_of_seeing.html)
   * Kyle - [Assignment](https://kylepayen02.github.io/assignment3.html)
   * Khin - [Assignment](https://khinkhin7.github.io/index.html)
+  * Jenny
 
 
 ##### Class 07 - Wednesday September 29
@@ -38,3 +39,4 @@
 * Nidhi - [Portrait of Stephanie T.](https://nk2788.github.io/portrait/)
 * Minjoon - [Portrait](https://mj0514.github.io/portrait.html)
 * Michelle - [Portrait of Zixuan](https://wan-michelle.github.io/netart/index.html)
+* Jenny
