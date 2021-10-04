@@ -36,3 +36,4 @@ Craft a response to the Berger “text.” This shouldn’t be a “written” r
 * Lillian - [poster](https://moyanlee.github.io/Assignment02.html)
 * Kyle P. - [poster](https://kylepayen02.github.io/poster.html)
 * Stephanie R. - [poster](https://rosales-stephanie.github.io/Week03/)
+* Jenny Shi - []
