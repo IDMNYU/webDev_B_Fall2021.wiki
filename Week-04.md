@@ -36,3 +36,4 @@
 * Zixuan - [The Picture of Amanuel Mebrahtu](https://pig208.github.io/Webdev/articles/portrait.html)
 * Stephanie T. - [Portrait of Nidhi](https://st3593.github.io/assignment04/)
 * Nidhi - [Portrait of Stephanie T.](https://nk2788.github.io/portrait/)
+* Minjoon - [Portrait](https://mj0514.github.io/portrait.html)
