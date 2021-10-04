@@ -33,4 +33,4 @@
 * Lillian - [assignment](https://moyanlee.github.io/Assignment04.html)
 * Frank - [Portrait of Stephanie R.](https://furrank.github.io/Portrait/)
 * Zixuan - [The Picture of Amanuel Mebrahtu](https://pig208.github.io/Webdev/articles/portrait.html)
-
+* Stephanie T. - [Portrait of Nidhi](https://st3593.github.io/assignment04/)
