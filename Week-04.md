@@ -35,6 +35,7 @@
 * Stephanie R. - [Portrait of Frank](https://rosales-stephanie.github.io/FranksFace/)
 * Zixuan - [The Picture of Amanuel Mebrahtu](https://pig208.github.io/Webdev/articles/portrait.html)
 * Stephanie T. - [Portrait of Nidhi](https://st3593.github.io/assignment04/)
+* Khin - [Portrait of Kyle](https://khinkhin7.github.io/index4)
 * Nidhi - [Portrait of Stephanie T.](https://nk2788.github.io/portrait/)
 * Minjoon - [Portrait](https://mj0514.github.io/portrait.html)
 * Michelle - [Portrait of Zixuan](https://wan-michelle.github.io/netart/index.html)
