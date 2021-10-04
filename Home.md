@@ -16,4 +16,5 @@ Student class sites:
 * Stephanie :monkey: [Class Site](https://rosales-stephanie.github.io)
 * Stephanie T. 🍓 - [Class Site](https://st3593.github.io/)
 * Lila 🌷
+* Jenny
 * Minjoon 🌙 [Class Site](https://mj0514.github.io/)
