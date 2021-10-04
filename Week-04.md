@@ -37,3 +37,4 @@
 * Stephanie T. - [Portrait of Nidhi](https://st3593.github.io/assignment04/)
 * Nidhi - [Portrait of Stephanie T.](https://nk2788.github.io/portrait/)
 * Minjoon - [Portrait](https://mj0514.github.io/portrait.html)
+* Michelle - [Portrait of Zixuan](https://wan-michelle.github.io/netart/index.html)
