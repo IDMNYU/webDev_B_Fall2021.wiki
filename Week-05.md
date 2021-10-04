@@ -4,7 +4,7 @@
 * Site Maps + Wireframes
 * CSS Positioning
 
-
+new discord link: https://discord.gg/SHS6Wpws
 ##### HW for Wednesday
 * Do this [MDN CSS positioning tutorial](https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout/Positioning) - and apply both relative and absolute positing values to your class page. Post a link below and be prepared to talk about what you did in class on Wed. 
  * Read: [Web Work -  A History of NET.ART](http://oldobjectsnewideas.com/_reading/greene_netart.pdf) + [With Galleries Closed, a Moment for Net Artists to Shine](https://www.nytimes.com/2020/05/06/arts/net-artists-galleries-coronavirus.html)
