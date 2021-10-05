@@ -17,3 +17,5 @@ new discord link: https://discord.gg/SHS6Wpws
 * Intro to pair programming / presentation project - HTML / CSS slide deck
 * Pair programming Studio
 ##### HW for Monday
+* Read - [The Art of the Internet, Restored and Out in the World](https://www.nytimes.com/2019/01/23/arts/design/internet-art-new-museum-rhizome.html), 2020
+*
