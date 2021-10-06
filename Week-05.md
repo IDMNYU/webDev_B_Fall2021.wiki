@@ -12,6 +12,7 @@ new discord link: https://discord.gg/SHS6Wpws
 ##### Positioning Assignments:
 * Nidhi - [assignment](https://nk2788.github.io/)
 * Rodrigo - [assignment](https://rlaldanac.github.io/)
+* Stephanie T. - [assignment](https://st3593.github.io/)
 
 ##### Class 09 - Wednesday October 6
 * Discuss NET.ART
