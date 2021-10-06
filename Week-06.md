@@ -2,7 +2,7 @@
 * class will be optional and remote. 
 
 NET.ART Pairs:
-1. Michelle, Khin + Jenny
+1. Michelle, Khin + Jenny -[Reabracadabra](https://anthology.rhizome.org/reabracadabra)
 2. Frank + Stephanie T
 3. Leo + Monse
 4. Kyle P + Lilian
