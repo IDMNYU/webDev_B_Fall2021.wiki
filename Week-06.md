@@ -8,7 +8,7 @@ NET.ART Pairs:
 4. Kyle P + Lilian
 5. Rodrigo + Amanuel
 6. Kyle + Lila
-7. Zixuan + Nihdi
+7. Zixuan + Nidhi -[M9NDFUKC.0+99](https://anthology.rhizome.org/m9ndfukc-0-99)
 
 ##### Class 11 - Wednesday October 13
 * pair programming studio
