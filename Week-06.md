@@ -1,6 +1,6 @@
 ##### Class 10 - Tuesday October 12 (NYU runs on a Monday schedule)
 * class will be optional and remote. 
-
+#### [NET.ART project prompt](https://github.com/IDMNYU/webDev_B_Fall2021/blob/main/week05/net_art.md)
 NET.ART Pairs:
 1. Michelle, Khin + Jenny -[Reabracadabra](https://anthology.rhizome.org/reabracadabra)
 2. Frank + Stephanie T
