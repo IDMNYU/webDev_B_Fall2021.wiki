@@ -29,8 +29,7 @@ new discord link: https://discord.gg/SHS6Wpws
 ##### HW
 * Read - [The Art of the Internet, Restored and Out in the World](https://www.nytimes.com/2019/01/23/arts/design/internet-art-new-museum-rhizome.html), 2020
 * Spend time looking at the artworks on [Rhizome's net.art Anthology](https://anthology.rhizome.org/) and [Chronus Art Center's last three exhibitions](http://www.chronusartcenter.org/en/exhibition/) 
-#### Assignment for Tuesay:
-* Use the stream to find other folks who liked similar works and pair yourselves up accordingly.  If you would like to work with someone in particular - reach out to them and then dm or email me. 
-* Be prepared to meet with your partner. Look at the work together and talk about the expirence of looking at it. Make notes - this conversation will lead to your talking points in the presentation. Take screen shots and/or recordings of yourself interacting with the work. If you each have a different experience of the piece - great! Show us and talk about the differences. Not simply "i liked it, s/he didn't" but actually what you each materially experienced on your different screens. 
+#### [NET.ART project prompt](https://github.com/IDMNYU/webDev_B_Fall2021/blob/main/week05/net_art.md)
+
 
 #### Presentations due during class Monday the 18th. You will have all of Tuesday and Wednesday the 13th to work with your partner in class. 
