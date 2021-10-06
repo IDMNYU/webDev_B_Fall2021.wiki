@@ -9,6 +9,7 @@ NET.ART Pairs:
 5. Rodrigo + Amanuel
 6. Kyle + Lila
 7. Zixuan + Nidhi -[M9NDFUKC.0+99](https://anthology.rhizome.org/m9ndfukc-0-99)
+8. Stephanie T. + Minjoon
 
 ##### Class 11 - Wednesday October 13
 * pair programming studio
