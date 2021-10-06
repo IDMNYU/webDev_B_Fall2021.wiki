@@ -13,6 +13,7 @@ new discord link: https://discord.gg/SHS6Wpws
 * Nidhi - [assignment](https://nk2788.github.io/)
 * Rodrigo - [assignment](https://rlaldanac.github.io/)
 * Stephanie T. - [assignment](https://st3593.github.io/)
+* Khin² - [assignment](https://khinkhin7.github.io/index.html)
 
 ##### Class 09 - Wednesday October 6
 * Discuss NET.ART
