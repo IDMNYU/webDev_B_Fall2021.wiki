@@ -16,6 +16,7 @@ new discord link: https://discord.gg/SHS6Wpws
 * Khin² - [assignment](https://khinkhin7.github.io/index.html)
 * Lillian - [assignment](https://moyanlee.github.io/)
 * Frank - [Assignment](https://furrank.github.io/)
+* Michelle - [assignment](https://wan-michelle.github.io/)
 
 ##### Class 09 - Wednesday October 6
 * Discuss NET.ART
