@@ -10,7 +10,7 @@ new discord link: https://discord.gg/SHS6Wpws
  * Read: [Web Work -  A History of NET.ART](http://oldobjectsnewideas.com/_reading/greene_netart.pdf) + [With Galleries Closed, a Moment for Net Artists to Shine](https://www.nytimes.com/2020/05/06/arts/net-artists-galleries-coronavirus.html)
 
 ##### Positioning Assignments:
-*
+* Nidhi - [assignment](https://nk2788.github.io/)
 
 ##### Class 09 - Wednesday October 6
 * Discuss NET.ART
