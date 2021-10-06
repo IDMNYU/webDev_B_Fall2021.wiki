@@ -15,6 +15,7 @@ new discord link: https://discord.gg/SHS6Wpws
 ##### Class 09 - Wednesday October 6
 * Discuss NET.ART
 * More CSS
+  * Intro to responsive web dev
 * Intro to pair programming / presentation project - HTML / CSS slide deck
 * Pair programming Studio
 ##### HW
