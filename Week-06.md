@@ -2,7 +2,7 @@
 * class will be optional and remote. 
 #### [NET.ART project prompt](https://github.com/IDMNYU/webDev_B_Fall2021/blob/main/week05/net_art.md)
 NET.ART Pairs:
-1. Michelle, Khin + Jenny -[Reabracadabra](https://anthology.rhizome.org/reabracadabra)
+1. Michelle, Khin + Jenny -[mezangelle](https://anthology.rhizome.org/mez-breeze)
 2. Frank + Stephanie T
 3. Leo + Monse
 4. Kyle P + Lilian
