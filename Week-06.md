@@ -7,7 +7,7 @@ NET.ART Pairs:
 3. Leo + Monse -[We=Link: Ten Easy Pieces](http://www.chronusartcenter.org/en/welink-ten-easy-pieces/)
 4. Kyle P + Lilian
 5. Rodrigo + Amanuel
-6. Kyle + Lila - [StarryNight] (https://anthology.rhizome.org/starrynight)
+6. Kyle + Lila - [StarryNight](https://anthology.rhizome.org/starrynight)
 7. Zixuan + Nidhi -[M9NDFUKC.0+99](https://anthology.rhizome.org/m9ndfukc-0-99)
 8. Stephanie T. + Minjoon
 
