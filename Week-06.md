@@ -5,7 +5,7 @@ NET.ART Pairs:
 1. Michelle, Khin + Jenny -[mezangelle](https://anthology.rhizome.org/mez-breeze)
 2. Frank + Stephanie T
 3. Leo + Monse -[We=Link: Ten Easy Pieces](http://www.chronusartcenter.org/en/welink-ten-easy-pieces/)
-4. Kyle P + Lilian
+4. Kyle P + Lilian [link](https://anthology.rhizome.org/nasty-nets)
 5. Rodrigo + Amanuel
 6. Kyle + Lila - [StarryNight](https://anthology.rhizome.org/starrynight)
 7. Zixuan + Nidhi -[M9NDFUKC.0+99](https://anthology.rhizome.org/m9ndfukc-0-99)
