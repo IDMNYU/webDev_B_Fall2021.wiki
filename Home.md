@@ -18,3 +18,4 @@ Student class sites:
 * Lila 🌷
 * Jenny
 * Minjoon 🌙 [Class Site](https://mj0514.github.io/)
+* Leo [Class Site](https://leo23230.github.io/)
