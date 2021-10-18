@@ -2,4 +2,7 @@
 * NET.ART Pair programming studio
 
 ##### Class 13 - Wednesday October 20
-* NET.ART Presentations!
+NET.ART Presentations!
+* group 1
+* group 2
+* etc
