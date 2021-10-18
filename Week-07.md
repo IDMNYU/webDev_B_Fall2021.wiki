@@ -6,3 +6,11 @@ NET.ART Presentations!
 * group 1
 * group 2
 * etc
+
+##### Assignemnt for Monday
+* Code Exercise
+  * [Flexbox Froggie](https://flexboxfroggy.com/)
+  * [Grid Garden](https://cssgridgarden.com/)
+
+* Read:
+* Create a web page using Flex + Grid display to write or create a response to the reading. 
