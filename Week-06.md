@@ -12,4 +12,4 @@ NET.ART Pairs:
 8. Stephanie T. + Minjoon - [Form Art](https://anthology.rhizome.org/form-art)
 
 ##### Class 11 - Wednesday October 13
-* pair programming studio
+* class cancelled :(
