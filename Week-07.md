@@ -4,7 +4,7 @@
 ##### Class 13 - Wednesday October 20
 NET.ART Presentations!
 * group 1
-* group 2
+* Frank and Stephanie - [Net Art Project](https://rosales-stephanie.github.io/NetArt/)
 * etc
 
 ##### Assignemnt for Monday
