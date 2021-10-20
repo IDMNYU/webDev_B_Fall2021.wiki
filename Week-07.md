@@ -9,8 +9,6 @@ NET.ART Presentations!
 * kyle and lila - [Net Art Project](https://ktx203.github.io/presentation)
 * group 3
 * Stephanie T. and Minjoon - [Net Art Project](https://st3593.github.io/presentation/)
-* group 4
-* Khin Jenny Michelle - [Net Art Project](https://wan-michelle.github.io/pairproj/)
 
 ##### Assignemnt for Monday
 * Code Exercises - [Flexbox Froggie](https://flexboxfroggy.com/) and [Grid Garden](https://cssgridgarden.com/)
