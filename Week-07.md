@@ -11,6 +11,8 @@ NET.ART Presentations!
 * Stephanie T. and Minjoon - [Net Art Project](https://st3593.github.io/presentation/)
 * group ∃½
 * Nidhi & Zixuan - [Netochka Nezvanova](https://pig208.github.io/Webdev/articles/netart/index.html)
+* group4
+* Lillian & Kyle.p - [Net Art Project](https://moyanlee.github.io/index1.html)
 
 ##### Assignemnt for Monday
 * Code Exercises - [Flexbox Froggie](https://flexboxfroggy.com/) and [Grid Garden](https://cssgridgarden.com/)
