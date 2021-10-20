@@ -5,7 +5,8 @@
 NET.ART Presentations!
 * group 1
 * Frank and Stephanie - [Net Art Project](https://rosales-stephanie.github.io/NetArt/)
-* etc
+* group 2 
+* kyle and lila - [Net Art Project](https://ktx203.github.io/presentation)
 
 ##### Assignemnt for Monday
 * Code Exercises - [Flexbox Froggie](https://flexboxfroggy.com/) and [Grid Garden](https://cssgridgarden.com/)
