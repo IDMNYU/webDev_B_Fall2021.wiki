@@ -9,7 +9,7 @@ NET.ART Presentations!
 * kyle and lila - [Net Art Project](https://ktx203.github.io/presentation)
 * group 3
 * Stephanie T. and Minjoon - [Net Art Project](https://st3593.github.io/presentation/)
-* group 3½
+* group ∃½
 * Nidhi & Zixuan - [Netochka Nezvanova](https://pig208.github.io/Webdev/articles/netart/index.html)
 
 ##### Assignemnt for Monday
