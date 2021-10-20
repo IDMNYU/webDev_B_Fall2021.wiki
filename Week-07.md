@@ -20,3 +20,6 @@ NET.ART Presentations!
 * Code Exercises - [Flexbox Froggie](https://flexboxfroggy.com/) and [Grid Garden](https://cssgridgarden.com/)
 * Read: [The Ecstasy of Communication](http://oldobjectsnewideas.com/_reading/baudrillard_theEcstasyofComunication.pdf) - Jean Baudrillard, 1988
 * Create a web page using Flex + Grid display to write or create a interactive design in response to the reading. Post by your name below:
+
+#### temp for presentation order:
+['Tam,Stephanie', 'Park,Minjoon', 'Pavia-Bravo,Monserat', 'Payen,Kyle', 'Melendez,Leo', 'Xia,Kyle', 'Khettry,Nidhi', 'Mebrahtu,Amanuel', 'Aldana,Rodrigo', 'Sushil,Anupam', 'Rosales,Stephanie', 'Wan,Michelle', 'Ablimit,Lila', 'Sanchez,Frank', 'Shi,Jenny', 'Khin,Khin', 'Li,Zixuan', 'Xu,Lillian']
