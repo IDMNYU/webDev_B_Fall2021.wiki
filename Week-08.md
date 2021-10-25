@@ -9,7 +9,7 @@
 * post one CSS animation property or resource you found in your research:
   * rebecca - [CSS Tricks](https://css-tricks.com/almanac/properties/a/animation/)
   * Khin - [Animate.css](https://animate.style/)
-  * stndt 
+  * Michelle - [animation crash course](https://www.youtube.com/watch?v=zHUpx90NerM)
 
 ##### Class 15 - Wednesday October 27
 * Intro to the Midterm
