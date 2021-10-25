@@ -1,5 +1,5 @@
 ##### Class 14 - Monday October 25
-* NET.ART Pair programming presentation (Monse + Leo)
+* NET.ART Pair programming presentation
 * Flex + Grid Display
 * Intro to the Midterm
 
