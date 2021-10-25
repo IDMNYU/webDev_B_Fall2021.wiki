@@ -15,6 +15,7 @@ NET.ART Presentations!
 * Read: [The Ecstasy of Communication](http://oldobjectsnewideas.com/_reading/baudrillard_theEcstasyofComunication.pdf) - Jean Baudrillard, 1988
 * Create a web page using Flex + Grid display to write or create a interactive design in response to the reading. Post by your name below:
 ##### Baudrillard responses:
+* Frank - [Baudrillard response](https://furrank.github.io/Assignments/TheEcstasyOfCommunication/)
 
 #### temp for presentation order:
 ['Pavia-Bravo,Monserat', 'Melendez,Leo','Mebrahtu,Amanuel', 'Aldana,Rodrigo', 'Wan,Michelle', 'Shi,Jenny', 'Khin,Khin', 'Xu,Lillian']
