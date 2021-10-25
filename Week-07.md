@@ -16,6 +16,7 @@ NET.ART Presentations!
 * Create a web page using Flex + Grid display to write or create a interactive design in response to the reading. Post by your name below:
 ##### Baudrillard responses:
 * Frank - [Baudrillard response](https://furrank.github.io/Assignments/TheEcstasyOfCommunication/)
+* Michelle - [Baudrillard response](https://wan-michelle.github.io/assignment07/)
 
 #### temp for presentation order:
 ['Pavia-Bravo,Monserat', 'Melendez,Leo','Mebrahtu,Amanuel', 'Aldana,Rodrigo', 'Wan,Michelle', 'Shi,Jenny', 'Khin,Khin', 'Xu,Lillian']
