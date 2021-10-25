@@ -12,4 +12,5 @@
 
 ##### Class 15 - Wednesday October 27
 * Intro to the Midterm
+* Images for the web
 * Intro to JS
