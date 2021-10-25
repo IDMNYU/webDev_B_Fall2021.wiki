@@ -18,6 +18,7 @@ NET.ART Presentations!
 * Frank - [Baudrillard response](https://furrank.github.io/Assignments/TheEcstasyOfCommunication/)
 * Michelle - [Baudrillard response](https://wan-michelle.github.io/assignment07/)
 * Stephanie T. - [Baudrillard response](https://st3593.github.io/week07/)
+* Zixuan - [Baudrillard response](https://pig208.github.io/Webdev/articles/ecstasy.html)
 
 #### temp for presentation order:
 ['Pavia-Bravo,Monserat', 'Melendez,Leo','Mebrahtu,Amanuel', 'Aldana,Rodrigo', 'Wan,Michelle', 'Shi,Jenny', 'Khin,Khin', 'Xu,Lillian']
