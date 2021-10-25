@@ -8,7 +8,7 @@ NET.ART Presentations!
 * Stephanie T. and Minjoon - [Net Art Project](https://st3593.github.io/presentation/)
 * Nidhi & Zixuan - [Netochka Nezvanova](https://pig208.github.io/Webdev/articles/netart/index.html)
 * Lillian & Kyle.p - [Net Art Project](https://moyanlee.github.io/index1.html)
-* khin jenny michelle - [Net Art Project](https://wan-michelle.github.io/pairprog/)
+* khin jenny michelle - [Net Art Project](https://junweishi666.github.io/pairprogramming_4/index.html)
 
 ##### Assignemnt for Monday
 * Code Exercises - [Flexbox Froggie](https://flexboxfroggy.com/) and [Grid Garden](https://cssgridgarden.com/)
