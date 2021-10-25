@@ -7,7 +7,7 @@
 * Finish [Baudrillard response](https://github.com/IDMNYU/webDev_B_Fall2021/wiki/Week-07#assignemnt-for-monday)
 * post one CSS animation property or resource you found in your research:
   * rebecca - [CSS Tricks](https://css-tricks.com/almanac/properties/a/animation/)
-  * stndt
+  * Khin - [Animate.css](https://animate.style/)
   * stndt 
 
 ##### Class 15 - Wednesday October 27
