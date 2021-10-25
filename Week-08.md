@@ -5,6 +5,7 @@
 
 ###### Assignment for Wendesday
 * Finish [Baudrillard response](https://github.com/IDMNYU/webDev_B_Fall2021/wiki/Week-07#assignemnt-for-monday)
+* Come to class with an idea for your midterm
 * post one CSS animation property or resource you found in your research:
   * rebecca - [CSS Tricks](https://css-tricks.com/almanac/properties/a/animation/)
   * Khin - [Animate.css](https://animate.style/)
