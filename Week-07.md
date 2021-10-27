@@ -21,6 +21,7 @@ NET.ART Presentations!
 * Stephanie T. - [Baudrillard response](https://st3593.github.io/week07/)
 * Zixuan - [Baudrillard response](https://pig208.github.io/Webdev/articles/ecstasy.html)
 * Lillian - [Baudrillard response](https://moyanlee.github.io/Assignment05.html)
+* Minjoon - [Baudrillard response](https://mj0514.github.io/Baudrillard_response/index.html)
 * Nidhi - [Baudrillard response](https://nk2788.github.io/baudrillard/)
 
 #### temp for presentation order:
