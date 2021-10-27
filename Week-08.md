@@ -16,6 +16,7 @@
   * Nidhi - [25 cool css animations](https://www.creativebloq.com/inspiration/css-animation-examples)
   * Stephanie - [CSS Animation Online Class](https://www.linkedin.com/learning/css-animation-14153685/)
   * Frank - [CSS Animation Tutorial Playlist](https://www.youtube.com/watch?v=jgw82b5Y2MU&list=PL4cUxeGkcC9iGYgmEd2dm3zAKzyCGDtM5)
+  * Kyle P. - [LambdaTest](https://www.lambdatest.com/blog/css-animations-tutorial/)
 ##### Class 15 - Wednesday October 27
 * Intro to the Midterm
 * Images for the web
