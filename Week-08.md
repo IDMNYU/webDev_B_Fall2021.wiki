@@ -14,6 +14,7 @@
   * Lillian - [fancy loading effect](https://www.youtube.com/watch?v=Xrx9v6DhzDo)
   * Stephanie T. - [W3Schools](https://www.w3schools.com/css/css3_animations.asp)
   * Nidhi - [25 cool css animations](https://www.creativebloq.com/inspiration/css-animation-examples)
+  * Frank - [CSS Animation Tutorial Playlist](https://www.youtube.com/watch?v=jgw82b5Y2MU&list=PL4cUxeGkcC9iGYgmEd2dm3zAKzyCGDtM5)
 ##### Class 15 - Wednesday October 27
 * Intro to the Midterm
 * Images for the web
