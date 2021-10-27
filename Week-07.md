@@ -23,6 +23,7 @@ NET.ART Presentations!
 * Lillian - [Baudrillard response](https://moyanlee.github.io/Assignment05.html)
 * Minjoon - [Baudrillard response](https://mj0514.github.io/Baudrillard_response/index.html)
 * Nidhi - [Baudrillard response](https://nk2788.github.io/baudrillard/)
+* Stephanie R. - [The Baudrillard Response](https://rosales-stephanie.github.io/Baudrillard%20Response/)
 
 #### temp for presentation order:
 ['Pavia-Bravo,Monserat', 'Melendez,Leo','Mebrahtu,Amanuel', 'Aldana,Rodrigo', 'Wan,Michelle', 'Shi,Jenny', 'Khin,Khin', 'Xu,Lillian']
