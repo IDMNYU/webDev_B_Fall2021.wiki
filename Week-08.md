@@ -13,6 +13,7 @@
   * Rodrigo - [pixel art animation](https://css-tricks.com/fun-times-css-pixel-art/)
   * Lillian - [fancy loading effect](https://www.youtube.com/watch?v=Xrx9v6DhzDo)
   * Stephanie T. - [W3Schools](https://www.w3schools.com/css/css3_animations.asp)
+  * Nidhi - [25 cool css animations](https://www.creativebloq.com/inspiration/css-animation-examples)
 ##### Class 15 - Wednesday October 27
 * Intro to the Midterm
 * Images for the web
