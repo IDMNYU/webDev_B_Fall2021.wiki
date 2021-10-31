@@ -19,6 +19,7 @@ new discord link: https://discord.gg/SHS6Wpws
 * Michelle - [assignment](https://wan-michelle.github.io/)
 * Stephanie R. - [Class Site](https://rosales-stephanie.github.io/)
 * Zixuan - [Assignment](https://pig208.github.io/Webdev/articles/reflection)
+* Jenny - [Assignment](https://junweishi666.github.io)
 
 ##### Class 09 - Wednesday October 6
 * Discuss NET.ART
