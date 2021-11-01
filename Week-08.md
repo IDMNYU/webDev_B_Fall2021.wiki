@@ -18,6 +18,7 @@
   * Frank - [CSS Animation Tutorial Playlist](https://www.youtube.com/watch?v=jgw82b5Y2MU&list=PL4cUxeGkcC9iGYgmEd2dm3zAKzyCGDtM5)
   * Kyle P. - [LambdaTest](https://www.lambdatest.com/blog/css-animations-tutorial/)
   * Monserat Pavia-Bravo - [CSS Animation for Beginners](https://thoughtbot.com/blog/css-animation-for-beginners)
+  * Zixuan - [Typewriter Effect](https://www.30secondsofcode.org/css/s/typewriter-effect)
 
 ##### Class 15 - Wednesday October 27
 * Intro to the Midterm
