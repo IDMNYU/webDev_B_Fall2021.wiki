@@ -4,4 +4,4 @@
 * Intro to JS
 
 ##### Class 17 - Wednesday November 3
-Midterm in class studio
+* Midterm in class studio
