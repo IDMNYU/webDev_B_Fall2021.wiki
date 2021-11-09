@@ -3,3 +3,6 @@
 ##### Class 19 - Wednesday November 10
 * DUE - final *live* projects posted to the wiki. 
   * In class critique. 
+
+##### Midterm Projects
+*
