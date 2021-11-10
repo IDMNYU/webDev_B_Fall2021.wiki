@@ -11,3 +11,4 @@
 * Stephanie T. - [Project Portfolio](https://st3593.github.io/resume/)
 * monse - [N Queen Problem](https://mnsrt13.github.io/midterm/home/)
 * Frank - [Continents and Covid](https://furrank.github.io/Midterm/)
+* Minjoon - [Door Maze](https://mj0514.github.io/Maze/Entrance.html)
