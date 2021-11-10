@@ -10,3 +10,4 @@
 * Zixuan - [The Newspaper Printer](https://pig208.github.io/Webdev/articles/newspaper-intro.html)
 * Stephanie T. - [Project Portfolio](https://st3593.github.io/resume/)
 * monse - [N Queen Problem](https://mnsrt13.github.io/midterm/home/)
+* Frank - [Continents and Covid](https://furrank.github.io/Midterm/)
