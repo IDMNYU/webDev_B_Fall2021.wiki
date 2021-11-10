@@ -15,5 +15,6 @@
 * Michelle - [portfolio](https://wan-michelle.github.io/midterm/)
 * Stephanie - [Domestic Violence during Covid Pandemic](https://rosales-stephanie.github.io/Midterm/)
 * Kyle P - [portfolio](https://kylepayen02.github.io/home.html)
+* Khin - [portfolio](https://khinkhin7.github.io/index_mid.html)
 
 ['Sushil,Anupam', 'Tam,Stephanie', 'Sanchez,Frank', 'Rosales,Stephanie', 'Park,Minjoon', 'Li,Zixuan', 'Melendez,Leo', 'Xia,Kyle', 'Wan,Michelle', 'Pavia-Bravo,Monserat', 'Payen,Kyle', 'Shi,Jenny', 'Khin,Khin', 'Aldana,Rodrigo', 'Mebrahtu,Amanuel', 'Khettry,Nidhi']
