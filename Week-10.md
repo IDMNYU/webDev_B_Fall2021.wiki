@@ -14,3 +14,4 @@
 * Minjoon - [Door Maze](https://mj0514.github.io/Maze/Entrance.html)
 * Michelle - [portfolio](https://wan-michelle.github.io/midterm/)
 * Stephanie - [Domestic Violence during Covid Pandemic](https://rosales-stephanie.github.io/Midterm/)
+* Kyle P - [portfolio](https://kylepayen02.github.io/home.html)
