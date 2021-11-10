@@ -13,3 +13,4 @@
 * Frank - [Continents and Covid](https://furrank.github.io/Midterm/)
 * Minjoon - [Door Maze](https://mj0514.github.io/Maze/Entrance.html)
 * Michelle - [portfolio](https://wan-michelle.github.io/midterm/)
+* Stephanie - [Domestic Violence during Covid Pandemic](https://rosales-stephanie.github.io/Midterm/)
