@@ -7,3 +7,4 @@
 ##### Midterm Projects
 * kyle x - [monke quote](https://ktx203.github.io/monke/start)
 * rodrigo - [net_art](https://rlaldanac.github.io/midterm_net_art.html)
+* Zixuan - [The Newspaper Printer](https://pig208.github.io/Webdev/articles/newspaper-intro.html)
