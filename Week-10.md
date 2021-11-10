@@ -5,4 +5,4 @@
   * In class critique. 
 
 ##### Midterm Projects
-*
+* kyle x - [monke quote](https://ktx203.github.io/monke/start)
