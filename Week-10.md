@@ -16,5 +16,6 @@
 * Stephanie - [Domestic Violence during Covid Pandemic](https://rosales-stephanie.github.io/Midterm/)
 * Kyle P - [portfolio](https://kylepayen02.github.io/home.html)
 * Khin - [portfolio](https://khinkhin7.github.io/index_mid.html)
+* Lillian - [portfolio](https://moyanlee.github.io/home.html)
 
 ['Aldana,Rodrigo', 'Mebrahtu,Amanuel', 'Khettry,Nidhi']
