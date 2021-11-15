@@ -1,4 +1,5 @@
 ##### Class 20 - Monday November 15
+* Finish up midterm pro0jects
 * Intro to the DOM + native JavaScript
 
 ##### Assignment
