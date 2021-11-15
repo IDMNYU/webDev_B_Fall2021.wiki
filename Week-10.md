@@ -17,5 +17,6 @@
 * Kyle P - [portfolio](https://kylepayen02.github.io/home.html)
 * Khin - [portfolio](https://khinkhin7.github.io/index_mid.html)
 * Lillian - [portfolio](https://moyanlee.github.io/home.html)
+* Nidhi - [Moodboard Generator](https://nk2788.github.io/midterm/index.html)
 
 ['Aldana,Rodrigo', 'Mebrahtu,Amanuel', 'Khettry,Nidhi']
