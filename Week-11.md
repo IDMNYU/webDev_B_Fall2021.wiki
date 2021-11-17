@@ -19,7 +19,6 @@
 * Frank + Michelle
 * Lillian + Nidhi
 * Minjoon Stephanie R.
-* Junwei + Rodrigo
-* Kyle P + Monse
+* Kyle P + Rodrigo - [button](https://rlaldanac.github.io/button_html)
 * Amanuel + Zixuan
 ##### Class 21 - Wednesday November 17
