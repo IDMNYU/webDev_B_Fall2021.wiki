@@ -10,7 +10,7 @@
 
 ##### Class 21 - Wednesday November 17
 * Pair programming button assignemnt
-##### Pairs
+###### Button projects:
 * Khin + Stephanie T - [button](https://st3593.github.io/button-project/)
 * Frank + Michelle - [button](https://furrank.github.io/Assignments/In-class/11_17/index.html)
 * Lillian + Nidhi - [button](https://nk2788.github.io/pairprogramming/index.html)
@@ -20,7 +20,9 @@
 
 
 #### Assignment for Monday
-* McLuhan reading response site
+* Using native javascript create a response site for the McLuhan / Fiore reading
 * Read - [The Medium is the Massage](http://oldobjectsnewideas.com/_reading/mcLuhan_TheMediumIsTheMassage.pdf) - Marshall McLuhan + Quentin Fiore, 1967
   * There will be a reading response / programming homework related to the reading due TBD
   * Optional Reading - [The Medium is the Message](https://web.mit.edu/allanmc/www/mcluhan.mediummessage.pdf) - Marshall McLuhan, 1964
+
+##### McLuhan response sites:
