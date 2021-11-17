@@ -13,7 +13,8 @@
   * There will be a reading response / programming homework related to the reading due TBD
   * Optional Reading - [The Medium is the Message](https://web.mit.edu/allanmc/www/mcluhan.mediummessage.pdf) - Marshall McLuhan, 1964
 
-
+##### Class 21 - Wednesday November 17
+* Pair programming button assignemnt
 ##### Pairs
 * Khin + Stephanie T
 * Frank + Michelle - [button](https://furrank.github.io/Assignments/In-class/11_17/index.html)
@@ -21,4 +22,4 @@
 * Minjoon Stephanie R. - [button](https://rosales-stephanie.github.io/button/)
 * Kyle P + Rodrigo - [button](https://rlaldanac.github.io/button_html)
 * Amanuel + Zixuan - [button](https://pig208.github.io/Webdev/articles/button.html)
-##### Class 21 - Wednesday November 17
+
