@@ -18,7 +18,7 @@
 * Khin + Stephanie T
 * Frank + Michelle
 * Lillian + Nidhi
-* Minjoon Stephanie R.
+* Minjoon Stephanie R. - [button](https://rosales-stephanie.github.io/button/)
 * Kyle P + Rodrigo - [button](https://rlaldanac.github.io/button_html)
 * Amanuel + Zixuan
 ##### Class 21 - Wednesday November 17
