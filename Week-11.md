@@ -20,5 +20,5 @@
 * Lillian + Nidhi - [button](https://nk2788.github.io/pairprogramming/index.html)
 * Minjoon Stephanie R. - [button](https://rosales-stephanie.github.io/button/)
 * Kyle P + Rodrigo - [button](https://rlaldanac.github.io/button_html)
-* Amanuel + Zixuan
+* Amanuel + Zixuan - [button](https://pig208.github.io/Webdev/articles/button.html)
 ##### Class 21 - Wednesday November 17
