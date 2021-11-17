@@ -11,7 +11,7 @@
 ##### Class 21 - Wednesday November 17
 * Pair programming button assignemnt
 ##### Pairs
-* Khin + Stephanie T
+* Khin + Stephanie T - [button](https://st3593.github.io/button-project/)
 * Frank + Michelle - [button](https://furrank.github.io/Assignments/In-class/11_17/index.html)
 * Lillian + Nidhi - [button](https://nk2788.github.io/pairprogramming/index.html)
 * Minjoon Stephanie R. - [button](https://rosales-stephanie.github.io/button/)
