@@ -26,3 +26,4 @@
   * Optional Reading - [The Medium is the Message](https://web.mit.edu/allanmc/www/mcluhan.mediummessage.pdf) - Marshall McLuhan, 1964
 
 ##### McLuhan response sites:
+* Frank - [Response](https://furrank.github.io/Assignments/TheMediumIsTheMassage/)
