@@ -28,3 +28,4 @@
 
 ##### McLuhan response sites:
 * Frank - [Response](https://furrank.github.io/Assignments/TheMediumIsTheMassage/)
+* Lillian - [Response](https://moyanlee.github.io/Assignment06.html)
