@@ -33,3 +33,4 @@
 * Stephanie T. - [Response](https://st3593.github.io/week11/)
 * Kyle P. - [Response](https://kylepayen02.github.io/mcluhan-response.html)
 * Zixuan - [Response](https://pig208.github.io/Webdev/articles/massage.html)
+* Minjoon - [Response](https://mj0514.github.io/The_Medium_is_the_Massage/index.html)
