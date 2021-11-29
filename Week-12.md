@@ -11,3 +11,4 @@ Expermiment [with a JS library that is new to you](https://github.com/IDMNYU/web
 
 * Frank - [JQuery webpage](https://furrank.github.io/Assignments/JSLibrary/)
 * Stephanie T. - [anime.js animation](https://st3593.github.io/week12/)
+* Nidhi - [three.js Library](https://nk2788.github.io/jibrary/)
