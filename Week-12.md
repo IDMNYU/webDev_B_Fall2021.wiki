@@ -13,3 +13,4 @@ Expermiment [with a JS library that is new to you](https://github.com/IDMNYU/web
 * Stephanie T. - [anime.js animation](https://st3593.github.io/week12/)
 * Nidhi - [three.js Library](https://nk2788.github.io/jibrary/)
 * Zixuan - [full-page](https://pig208.github.io/Webdev/articles/fullpage.html)
+* Lillian - [d3 library](https://moyanlee.github.io/Assignment07.html)
