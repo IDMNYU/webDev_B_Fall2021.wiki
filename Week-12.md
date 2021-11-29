@@ -15,3 +15,4 @@ Expermiment [with a JS library that is new to you](https://github.com/IDMNYU/web
 * Zixuan - [full-page](https://pig208.github.io/Webdev/articles/fullpage.html)
 * Lillian - [d3 library](https://moyanlee.github.io/Assignment07.html)
 * kyle x - [calc](https://ktx203.github.io/calculator/)
+* michelle - [velocity](https://wan-michelle.github.io/assignment08/)
