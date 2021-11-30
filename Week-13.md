@@ -5,3 +5,4 @@
 * Final project proposals:
   * Khin² - [Final Project Proposal](https://khinkhin7.github.io/index_proposal.html)
   * stndt 2
+  * Zixuan - [react-brainf**ked](https://pig208.github.io/Webdev/articles/final.html)
