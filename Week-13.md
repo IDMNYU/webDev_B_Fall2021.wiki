@@ -13,3 +13,4 @@
   * Stephanie T. - [Santa Says](https://st3593.github.io/proposal/)
   * Michelle - [final project proposal](https://wan-michelle.github.io/finalproposal/)
   * Monse - [final project proposal](https://www.figma.com/file/M3RcETFG7qOtaQD7Zhjm2d/Untitled?node-id=0%3A1)
+  * Minjoon -[Final Project Proposal](https://mj0514.github.io/Proposal/proposal1.html)
