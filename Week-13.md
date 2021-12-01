@@ -11,3 +11,4 @@
   * Rodrigo - [Final Project Proposal](https://rlaldanac.github.io/final_pres_1.html)
   * Lillian - [Final Project Proposal](https://moyanlee.github.io/proposal1.html)
   * Stephanie T. - [Santa Says](https://st3593.github.io/proposal/)
+  * Michelle - [final project proposal](https://wan-michelle.github.io/finalproposal/)
