@@ -8,3 +8,4 @@
   * Zixuan - [react-brainf**ked](https://pig208.github.io/Webdev/articles/final.html)
   * Frank - [Final Project Proposal - Albums](https://furrank.github.io/Final_Proposal/)
   * Nidhi - [Final Project Proposal](https://docs.google.com/presentation/d/1wjuV4GrdzydAwnT6Li9zfGddOxPEKMwkLOBsEeiVlfI/edit?usp=sharing)
+  * Rodrigo - [Final Project Proposal](https://rlaldanac.github.io/final_pres_1.html)
