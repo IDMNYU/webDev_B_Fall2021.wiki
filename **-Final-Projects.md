@@ -3,4 +3,4 @@ post links to your final projects with your name below
 * kyle x - [instaclone](https://ktx203.github.io/clone/)
 * zixuan - [react-bf](https://pig208.github.io/react-brainfucked/)
 * Khin - [3DPhotobook](https://khinkhin7.github.io/index_final.html)
-* Lillian - [moodspace](https://moyanlee.github.io/final.html)
+* Lillian - [Mood Space](https://moyanlee.github.io/final.html)
