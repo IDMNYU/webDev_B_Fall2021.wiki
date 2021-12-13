@@ -5,3 +5,4 @@ post links to your final projects with your name below
 * Khin - [3DPhotobook](https://khinkhin7.github.io/index_final.html)
 * Lillian - [Mood Space](https://moyanlee.github.io/final.html)
 * Kyle P. - [All About Love](https://kylepayen02.github.io/final.html)
+* Minjoon - [Online Launchpad](https://mj0514.github.io/Final/index.html)
