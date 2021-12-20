@@ -40,3 +40,4 @@ Finish cleaning the fridge exercise
 * Minjoon - [my homework](https://docs.google.com/presentation/d/1ITBPHTZIa-m3UpinuBbkXaE-7BK1l4zSISeGkT8Pk7U/edit?usp=sharing)
 * Stephanie T. - [my homework](https://st3593.github.io/week02/)
 * Stephanie R. - [my homework](https://docs.google.com/document/d/1xhHLOnDbwtITLV3Vj0ASApTgUMbj9qBR-D_dPdXNubk/edit?usp=sharing)
+* Leo - [hw](https://leo23230.github.io/ReadingResponses/index.html)
