@@ -10,6 +10,7 @@ NET.ART Presentations!
 * Lillian & Kyle.p - [Net Art Project](https://moyanlee.github.io/index1.html)
 * khin jenny michelle - [Net Art Project](https://junweishi666.github.io/pairprogramming_4/index.html)
 * Rodrigo & Amanuel - [Net Art Project](https://rlaldanac.github.io/net_art_root.html)
+* Leo - [Net Art Project](https://leo23230.github.io/artist_project.html)
 
 ##### Assignemnt for Monday
 * Code Exercises - [Flexbox Froggie](https://flexboxfroggy.com/) and [Grid Garden](https://cssgridgarden.com/)
