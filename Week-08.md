@@ -19,5 +19,6 @@
   * Kyle P. - [LambdaTest](https://www.lambdatest.com/blog/css-animations-tutorial/)
   * Monserat Pavia-Bravo - [CSS Animation for Beginners](https://thoughtbot.com/blog/css-animation-for-beginners)
   * Zixuan - [Typewriter Effect](https://www.30secondsofcode.org/css/s/typewriter-effect)
+  * Jenny - [CSS Animation Shorthand](https://www.digitalocean.com/community/tutorials/css-animation-shorthand)
 
 
